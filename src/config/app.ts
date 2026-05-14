@@ -16,7 +16,11 @@ export const config = {
         jwtExpiresIn: process.env.JWT_EXPIRES_IN || "1d",
     },
     database: {
-        type: (process.env.DB_TYPE || "sqlite") as any,
-        database: process.env.DB_DATABASE || "database.sqlite",
+        type: (process.env.DB_TYPE || "mysql") as any,
+        host: process.env.DB_HOST || "mysql",
+        port: Number(process.env.DB_PORT) || 3306,
+        username: process.env.DB_USERNAME || "root",
+        password: process.env.DB_PASSWORD || "secret",
+        database: process.env.DB_DATABASE || "app_db",
     }
 };
