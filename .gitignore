@@ -1,0 +1,35 @@
+# Thư mục chứa thư viện (Không bao giờ đẩy lên Git)
+node_modules/
+
+# Thư mục mã nguồn sau khi đã được biên dịch sang JS
+dist/
+build/
+
+# Các file cấu hình chứa thông tin nhạy cảm (Mật khẩu, Key bảo mật)
+.env
+.env.production
+.env.staging
+
+# Các file Database cục bộ (Tránh làm mất dữ liệu của team khi Merge code)
+*.sqlite
+*.sqlite3
+*.db
+database.sqlite
+
+# File log lỗi của hệ thống
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+logs/
+*.log
+
+# Cấu hình của các hệ điều hành và Trình soạn thảo (IDE)
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj

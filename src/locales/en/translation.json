@@ -1,0 +1,16 @@
+{
+    "validation": {
+        "name_required": "Name is required",
+        "name_string": "Name must be a string",
+        "name_min": "Name must be at least 3 characters",
+        "email_required": "Email is required",
+        "email_invalid": "Invalid email format",
+        "invalid_data": "Invalid data"
+    },
+    "user": {
+        "not_found": "User not found",
+        "email_exists": "Email already exists in the system",
+        "created_success": "User created successfully",
+        "updated_success": "User updated successfully"
+    }
+}

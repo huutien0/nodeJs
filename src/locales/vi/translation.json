@@ -1,0 +1,16 @@
+{
+    "validation": {
+        "name_required": "Tên không được để trống",
+        "name_string": "Tên phải là chuỗi ký tự",
+        "name_min": "Tên phải có ít nhất 3 ký tự",
+        "email_required": "Email không được để trống",
+        "email_invalid": "Email không đúng định dạng",
+        "invalid_data": "Dữ liệu không hợp lệ"
+    },
+    "user": {
+        "not_found": "Không tìm thấy user",
+        "email_exists": "Email đã tồn tại trong hệ thống",
+        "created_success": "Tạo người dùng thành công",
+        "updated_success": "Cập nhật thông tin người dùng thành công"
+    }
+}
